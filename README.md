@@ -1,31 +1,35 @@
-# 🌿 Seeds of Doubt – Zetsubou No Shima Easter Egg Guide
+# Zetsubou No Shima Guide
 
-![Zetsubou Banner](https://raw.githubusercontent.com/PHTMGatt/12-React-Portfolio/main/src/assets/photos/Zetsubou.png)
+> **Retired.** This was one of the original one-map sites behind Zombies Hub 1.0, and its own site is offline. The current guide is live at **[Zombies Hub 2.0](https://zombies-hub-2-0.onrender.com/maps/zetsubou-no-shima)** ([source](https://github.com/PHTMGatt/Zombies-Hub-2.0)).
 
-A React-based visual walkthrough of the **Zetsubou No Shima** main Easter Egg from *Call of Duty: Black Ops III Zombies*.  
-Follow the mission to save **Takeo Masaki** and complete the **Seeds of Doubt** quest.
+A walkthrough site for *Seeds of Doubt*, the main Easter egg on the Call of Duty Zombies map Zetsubou No Shima.
 
----
+![Zetsubou No Shima guide home page](docs/portfolio/cover.webp)
 
-## 🧭 Guide Sections
+Solo project by Bryen Gatt, 2025. Kept as the "before" picture: each map was its own app and its own site until 2.0 brought them together.
 
-- Prerequisites  
-- Reveal Blueprint  
-- Cog 1 – Anywhere But Here  
-- Cog 2 – Blue Water Plant & Cannon  
-- Cog 3 – Electrified Zipline Jump  
-- Elevator & Giant Thrasher Boss  
-- Rewards & Trivia  
+## What is in it
 
----
+- Prerequisites and revealing the blueprint
+- A page for each of the three cogs
+- Buildables: gas mask, KT-4 and shield
+- The elevator and boss fight, then rewards and trivia
 
-## 🚀 Live Demo (once Render is active)
+Built with React, React Router and Vite.
 
-▶️ [Launch the Guide on Render](https://your-zetsubou-guide.onrender.com)  
-*Note: You may need to wait a few seconds for the Render server to wake up.*
+## Run it locally
 
----
+Needs Node.js 20 or newer.
 
-## 📄 License
+```bash
+git clone https://github.com/PHTMGatt/Zetsubou-Guide.git
+cd Zetsubou-Guide
+npm install
+npm run dev       # http://localhost:3000
+```
 
-This project is open source under the [MIT License](./LICENSE).
+There are no automated tests, and the packages are from 2025. Fine for a look on your own machine; update them before hosting it anywhere.
+
+## Credits
+
+A fan project, not connected to Activision or Treyarch. Call of Duty names and images belong to their owners. The code is under the [MIT License](LICENSE).
